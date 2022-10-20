@@ -38,6 +38,41 @@ After reordering documents and web pages, there is a function that can also grea
 At the same time, in this app, the user can join a forum. They can chat online after registering and choose to chat privately, or they can express their opinions in a public forum. This allows the blind to solve some previously unsolved problems in a social way, and at the same time enriches the social activities that the blind have few before.
 
 # Design Process
-## 
+## Persona for target user
+<img width="504" alt="截屏2022-10-21 00 04 38" src="https://user-images.githubusercontent.com/109893641/197000628-ab3c08c9-afbe-4a58-9489-40b2d662ea47.png">
+
+The above is the persona I made is my target user and i simulate a scenario mainly describes the use logic of the app. Mike is a blind student. One day he encountered a web page with a complicated layout when he was using the voiceover mode to surf the Internet. Then he used gesture operation to copy the top url and put it on the upload url interface in the app. Immediately, the app reorders the web layout, and Mike can then browse the web pages normally in voiceover mode.
+
+## Low fidelity prototype and storyboard
+![IMG_1457](https://user-images.githubusercontent.com/109893641/197003592-757eefd0-75d9-4988-8d80-14b83b1038ae.jpg)
+![IMG_1458](https://user-images.githubusercontent.com/109893641/197003602-ae7edc4b-3c35-4eba-bc38-1da508cfc389.jpg)
+
+The above are the low-fidelity prototypes and storyboards I made during the design process. The storyboards helped me clarify the flow of my app, and the low-fidelity prototypes helped me clarify what basic functions my app needs and how I plan to arrange them. In order to facilitate blind users to use my app, I hope to design the entire app in a top-to-bottom mode, and put a back button at the bottom of each interface for users to return to the previous layer. These ideas help me to make the final high fidelity prototype.
+
+## High fidelity prototype
+<img width="877" alt="截屏2022-10-21 00 47 10" src="https://user-images.githubusercontent.com/109893641/197009624-1fa44e5f-f5a9-49cc-a731-06917900e666.png">
+
+Above is my final high-fidelity prototype with 24 screens in total. During the period, it was modified after several user tests through user feedback.
+
+## User test feedback record
+First test:
+The user feedback is not very clear about the operation method of the app, and I hope to add some tips to help the user's operation.
+Changes made:
+The introduction function is added at the beginning, which is convenient for users to understand the specific function of each function and how to use it.
+
+Second test:
+User feedback said that the logic returned after upload is finally read is incorrect. Should go back to the re-upload interface instead of the confirmation upload interface.
+changes made:
+Modify the logic of back so that it is logical for users to re-upload after reading the content.
+
+Third test:
+Users have reported that there are left and right operations in the forum private chat option. Users are likely to accidentally touch the personalized signature on the friend information interface and then go all the way down, so that they cannot find where the avatar is and cannot enter the private chat.
+changes made:
+Close the interaction between the user and the friend's personal signature, only the avatar is set to be clickable, so as to maintain the overall style of the entire app from top to bottom.
+
+Fourth test:
+User feedback said that the small box on the login interface to keep the login interface cannot be unchecked after being checked.
+changes made:
+Add a prototype interface to make an unchecked interface to connect with the original checked interface.
 
 # References
