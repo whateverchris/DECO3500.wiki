@@ -76,3 +76,18 @@ changes made:
 Add a prototype interface to make an unchecked interface to connect with the original checked interface.
 
 # References
+[1] Orange Guideline. “VoiceOver user guide” Orange Guideline
+https://a11y-guidelines.orange.com/en/mobile/ios/voiceover/
+(accessed n.d.).
+[2] American foundation for the blind. “Screen readers” AFB
+https://www.afb.org/blindness-and-low-vision/using-technology/assistive-technology-products/screen-readers
+(accessed n.d.).
+[3] Alex Zakharenkov. “How Do Blind People Use the Internet? Difficulties and Tools to Help Them Out” Pixelplex
+https://pixelplex.io/blog/how-do-blind-people-use-the-internet/
+(accessed Sept.2020).
+[4] Christopher Power, André Pimenta Freire, Helen Petrie, David Swallow “Guidelines are Only Half of the Story: Accessibility Problems Encountered by Blind Users on the Web ”
+https://www.firah.org/upload/notices3/2012/2207676-2207736.pdf
+(accessed May.2012).
+[5] nytime.“For Blind Internet Users, the Fix Can Be Worse Than the Flaws” nytimes
+https://www.nytimes.com/2022/07/13/technology/ai-web-accessibility.html
+(accessed Jul.2022).
