@@ -14,7 +14,7 @@ Personal Project
 
 UI/UX Designer
 
-Reference
+# Reference
 
 1. Gross, E., January 28, 2019, &amp; Provided, C. (2019, January 28). Students develop augmented reality software to help those with hearing loss. Cornell Chronicle. Retrieved October 21, 2022, from https://news.cornell.edu/stories/2019/01/students-develop-augmented-reality-software-help-those-hearing-loss 
 
