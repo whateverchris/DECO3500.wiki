@@ -4,7 +4,7 @@ This is a project for DECO 3500 - Social & Mobile Computing. It aims at allowing
 
 # Poster
 ![32e61a3f363887ec7c34d0e79a42ab6](https://user-images.githubusercontent.com/54293783/197082658-b76769aa-7083-4e60-8c80-b8dc3c189c1d.jpg)
-# Design Process Brief
+# Outline for design approaches
 Once the targer user is confirmed and aims to a group of people who surrfering from hearing imparied. My first step is to find related information such as quick statistics (see research section) on the internet to get the basic understanding of this group of people. And of course , 
 
 # Research Process
@@ -19,7 +19,16 @@ Once the targer user is confirmed and aims to a group of people who surrfering f
 
 They are using computer vision and face recognition to located a person's face and to position the captions under the speak's chin. The text size and color change based on the speaker's tone and emphasis.
 
+
 #Prototype
+
+All the high fidelity prototypes that showing downbelow are the final version of application based on user testing and evaluation (See user testing and evaluation section).
+
+I will break down all the features of Seize Sound.
+
+## Landing Page and Guide
+
+![image](https://user-images.githubusercontent.com/54293783/197097579-ce130389-d3fb-468d-a4e7-d0fbe2cf0e45.png)
 
 
 # References
