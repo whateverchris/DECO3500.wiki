@@ -19,6 +19,8 @@ Once the targer user is confirmed and aims to a group of people who surrfering f
 
 They are using computer vision and face recognition to located a person's face and to position the captions under the speak's chin. The text size and color change based on the speaker's tone and emphasis.
 
+#Prototype
+
 
 # References
 
