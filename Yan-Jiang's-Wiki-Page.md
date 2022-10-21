@@ -26,9 +26,21 @@ All the high fidelity prototypes that showing downbelow are the final version of
 
 I will break down all the features of Seize Sound.
 
-## Landing Page and Guide
+## Seize Mode
+![image](https://user-images.githubusercontent.com/54293783/197152118-92b1349c-15ee-476a-a85b-dc8335f2f232.png)
 
-![image](https://user-images.githubusercontent.com/54293783/197097579-ce130389-d3fb-468d-a4e7-d0fbe2cf0e45.png)
+User is able to adjust the color/lightness/saturation of the marks based on personal perference.
+
+## Create Mode
+![image](https://user-images.githubusercontent.com/54293783/197152555-15fda403-a645-4e08-a7a0-20a17054c6d7.png)
+
+User is able to draw anything they want based the mood. 
+![image](https://user-images.githubusercontent.com/54293783/197152917-27dc6519-592a-4df7-ac42-38ae1ee18409.png)
+
+Or they can use preset mark to do the work
+
+## P
+
 
 
 # References
