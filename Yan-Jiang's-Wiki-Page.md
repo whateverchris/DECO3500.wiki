@@ -2,17 +2,12 @@
 
 This is a project for DECO 3500 - Social & Mobile Computing. It aims at allowing hearing impaired people to see,feel and interact with sound by using AR technology.
 
-## Date
+# Poster
+![32e61a3f363887ec7c34d0e79a42ab6](https://user-images.githubusercontent.com/54293783/197082658-b76769aa-7083-4e60-8c80-b8dc3c189c1d.jpg)
+# Design Process Brief
 
-Aug 2021 - Nov 2021
 
-## Team
 
-Personal Project
-
-## Role
-
-UI/UX Designer
 
 # References
 
