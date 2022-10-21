@@ -13,6 +13,11 @@ Once the targer user is confirmed and aims to a group of people who surrfering f
 
 ![image](https://user-images.githubusercontent.com/54293783/197086561-3fcd19b7-886d-4cf2-8519-d6fb9d766e49.png)
 
+## 2. AR software to help thoese with hearing loss
+
+![image](https://user-images.githubusercontent.com/54293783/197087038-9e191e6b-483c-4cbd-9cc2-b211e0884ac8.png)
+
+They are using computer vision and face recognition to located a person's face and to position the captions under the speak's chin. The text size and color change based on the speaker's tone and emphasis.
 
 
 # References
