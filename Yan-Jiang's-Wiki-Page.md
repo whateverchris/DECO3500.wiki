@@ -12,7 +12,7 @@ Once the targer user is confirmed and aims to a group of people who surrfering f
 ## 1. Data and Statistics About Hearing Loss in Children
 
 ![image](https://user-images.githubusercontent.com/54293783/197086561-3fcd19b7-886d-4cf2-8519-d6fb9d766e49.png)
-
+<img src="images/cover.png" alt="Cover" width="50%"/>
 ## 2. AR software to help thoese with hearing loss
 
 ![image](https://user-images.githubusercontent.com/54293783/197087038-9e191e6b-483c-4cbd-9cc2-b211e0884ac8.png)
