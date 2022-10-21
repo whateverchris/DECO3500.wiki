@@ -5,7 +5,13 @@ This is a project for DECO 3500 - Social & Mobile Computing. It aims at allowing
 # Poster
 ![32e61a3f363887ec7c34d0e79a42ab6](https://user-images.githubusercontent.com/54293783/197082658-b76769aa-7083-4e60-8c80-b8dc3c189c1d.jpg)
 # Design Process Brief
+Once the targer user is confirmed and aims to a group of people who surrfering from hearing imparied. My first step is to find related information such as quick statistics (see research section) on the internet to get the basic understanding of this group of people. And of course , 
 
+# Research Process
+
+## 1. Data and Statistics About Hearing Loss in Children
+
+![image](https://user-images.githubusercontent.com/54293783/197086561-3fcd19b7-886d-4cf2-8519-d6fb9d766e49.png)
 
 
 
