@@ -3,6 +3,7 @@
 
 # Link to the prototype
 https://xd.adobe.com/view/554574ac-23c8-4e67-8eb5-848f5fd60178-0016/screen/8ee8e632-ddb8-4e32-be61-a7b1021dbae4
+https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/sensor%20prototype.MP4
 
 # Summary
 ## Domain
@@ -52,6 +53,7 @@ The prototype is not tangible enough, it would be better if there is a physical 
 ### Prototype 3
 The final prototype is composed by two parts, the navigation part and the obstacle detection part. 
 ![Interface of the final prototype](https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/Final%20prototype%201.png)
+(It is also accessible via this link https://xd.adobe.com/view/554574ac-23c8-4e67-8eb5-848f5fd60178-0016/screen/8ee8e632-ddb8-4e32-be61-a7b1021dbae4)
 Video link to the obstacle detection prototype
 [sensor prototype](https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/sensor%20prototype.MP4)
 
