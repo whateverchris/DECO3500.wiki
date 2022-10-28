@@ -1,5 +1,5 @@
 # Poster 
- 
+ ![poster](https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/SmartCane%20Poster.png)
 
 # Link to the prototype
 https://xd.adobe.com/view/554574ac-23c8-4e67-8eb5-848f5fd60178-0016/screen/8ee8e632-ddb8-4e32-be61-a7b1021dbae4
@@ -32,7 +32,7 @@ At this stage, the prototype is the final iteration with improvements and adjust
 
 **Prototype Productions, Evaluations and Iterations**
 ## Prototype 1
- 
+ ![](https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/week8%20progress%20and%20stand-up.png)
 The first prototype was pretty rough, there were two main functions of the first prototype:
 1.	A sensor at the bottom which detects obstacles and provides feedback with vibration when the user is approaching an obstacle
 2.	A navigation system on the top of the cane using voice recognition as input, and braille as output
@@ -41,7 +41,7 @@ Feedbacks:
 2.	Detecting obstacles is kind of the feature which an old-fashioned blind cane already has.
 
 ## Prototype 2
- 
+ https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/week10%20progress%20and%20stand-up.png
 Regarding the feedback gained from the first prototype, the second prototype has made the following changes:
 1.	Deleted the obstacle detection feature
 2.	Created a higher fidelity of prototype
