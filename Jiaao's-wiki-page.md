@@ -47,6 +47,18 @@ Regarding the feedback gained from the first prototype, the second prototype has
 2.	Created a higher fidelity of prototype
 3.	Consider a new way of input instead of voice recognition
 Feedbacks:
+The prototype is not tangible enough, it would be better if there is a physical device.
+
+### Prototype 3
+The final prototype is composed by two parts, the navigation part and the obstacle detection part. 
+![Interface of the final prototype](https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/Final%20prototype%201.png)
+Video link to the obstacle detection prototype
+[sensor prototype](https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/sensor%20prototype.MP4)
+
+At this stage to avoid social-awkwardness, the input method of the prototype has been changed to braille typing on the handle of the blind cane to avoid the issues from the first feedbacks, and also the prototype has added back the obstacle detection, it has been considered that my design feature is different, it tells you how far you are away from the obstacles, if you are using an old-fashioned blind cane you'll only know there is an obstacle when it touches one.
+The prototype uses an Arduino board to simulate the radar sensor at the bottom part of the SmartCane the Arduino code is uploaded here ([Arduino code](https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/arduino%20code/Hello_LightSensor/Hello_LightSensor.ino)). More details of it can be found in the video.
+Linking back to the social and mobile concept, the final prototype is private (operating all by the user itself, while avoiding any considered social awkwardness) and location-specific and location-aware (the navigation system).
+
  
 # Reference
 [1]L. Kumar, "Daily Life Problems, Struggle and Challenges Faced by Blind People", WeCapable, 2022. [Online]. Available: https://wecapable.com/problems-faced-by-blind-people/. [Accessed: 04- Sep- 2022].
