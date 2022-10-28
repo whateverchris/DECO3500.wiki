@@ -18,13 +18,13 @@ Hence, according to the current situation of the blind and visually impaired gro
 ## Process
 ### Process of work
 * Initial Requirements & Design (Week 7)
-At this stage, domain and problem is defined, and academic research is conducted. (Some useful resource regarding the research can be found in academic study website.docx under Jiaao Yu folder) [](academic study website.docx)[Academic study website.docx](https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/academic%20study%20websites.docx)
+At this stage, domain and problem is defined, and academic research is conducted. (Some useful resource regarding the research can be found in academic study website.docx under Jiaao Yu folder) [Academic study website.docx](https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/academic%20study%20websites.docx)
 Observation has been also been conducted in two types of sites, details including purpose, notes, insights and conclusions can be found in observation.docx under Jiaao Yu’s folder.[observation.docx](https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/observation.docx)
 
 * Prototype & Initial Evaluation (Week 9)
 At this stage, the first prototype is produced, and the initial evaluation is started. The initial evaluation was tested with users without disabilities, the purpose is to test the concept and the interaction and see if they can understand and accept the concept.
  Iteration & Formal Evaluation (Week 11)
-In week 11, the prototype should be improved regarding the feedback from the initial evaluation, and the formal evaluation is conducted. The second iteration of the prototype could have the functions of physical inputs and outputs. This time the tested users should be from the actual potential users, which are the blind and visually impaired group.
+In week 11, the prototype is improved regarding the feedback from the initial evaluation, and the formal evaluation is conducted. The second iteration of the prototype has the functions of physical inputs and outputs. This time, the tested users are from the actual potential users, which are the blind and visually impaired group.
 * Final Prototype (Week 12)
 At this stage, the prototype is the final iteration with improvements and adjustments based on the evaluations, and be ready for the showcase.
 
