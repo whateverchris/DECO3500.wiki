@@ -41,7 +41,7 @@ Feedbacks:
 2.	Detecting obstacles is kind of the feature which an old-fashioned blind cane already has.
 
 ## Prototype 2
- https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/week10%20progress%20and%20stand-up.png
+![](https://github.com/whateverchris/DECO3500/blob/main/Jiaao%20YU/week10%20progress%20and%20stand-up.png)
 Regarding the feedback gained from the first prototype, the second prototype has made the following changes:
 1.	Deleted the obstacle detection feature
 2.	Created a higher fidelity of prototype
