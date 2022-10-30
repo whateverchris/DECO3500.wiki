@@ -5,7 +5,7 @@ This is a project for DECO 3500 - Social & Mobile Computing. It aims at allowing
 # Poster
 ![32e61a3f363887ec7c34d0e79a42ab6](https://user-images.githubusercontent.com/54293783/197082658-b76769aa-7083-4e60-8c80-b8dc3c189c1d.jpg)
 # Outline for design approaches
-##Stage 1
+## Stage 1
 Once the targer user is confirmed and aims to a group of people who surrfering from hearing imparied. My first step is to find related information such as quick statistics (see research section) on the internet to get the basic understanding of this group of people. And of course , I have conducted three interview with hearing impairment people to find out if there is any design opportunities exsists.
 
 There are my main foundings during the interview:
