@@ -11,16 +11,16 @@ Once the targer user is confirmed and aims to a group of people who surrfering f
 There are my main foundings during the interview:
 
 
-Most of people have their hearing aid on thei hear which causes some kind feeling of embarrassment. Since my initial goal is realted to accessibility ( from my understanding, the funcation of accessbility is to make a person to live like a normal person), I found there are a lot of exisiting physical devices or mobile application have already in the market to help these group of people to maintain their daily life (see Research Process). However, there is not specifc application to explore the inner world of these group of people. Some people told me that they usually talk to each other if it's in the same community. But it's only happend in the same community. There is no product to allow them to interact with the outside of world ,to express their feeling, to make some new friends.  So it's my approach  to give a solution for this issue.
+Most of people have the hearing aids on their hear which causes some kind feeling of embarrassment. Since my initial goal is related to accessibility ( from my understanding, the function of accessibility is to make a person to live like a normal person), I found there are a lot of existing physical devices or mobile applications have already in the market to help these group of people to maintain their daily life (see Research Process). However, there is not specific application to explore the inner world of these group of people. Some people told me that they usually talk to each other if they are in the same community. There is no product to allow them to interact with the outside of world ,to express their feeling, to make some new friends.  So it's my approach  to give a solution for this issue.
 
 ## Stage 2
 
 Based on that, I did second interview to find out which tool/platform they use frequently to interact with the world. 
-It turns out they normally use Weibo, Wechat to see the hot news around the world. But I don't find any tool/platform specificly focusing on hearing imparied people. Then, I conducted a poll that listing current popular way to express feeling  - writing a journal , painting , talk to close friends. It turns out they perfer to write a journal rather than others. But they really want to paint something but lack of skill of painting. During this interview, leading me to the this approach , I want to make a mobile application that related to paint which allow them to express the feeling. 
+It turns out they normally use Weibo, Wechat to see the hot news around the world. There is no any tools/platforms specificly focusing on hearing imparied people. Then, I conducted a poll that listing current popular way to express feeling  - writing a journal , painting , talk to close friends. It turns out they perfer to write a journal rather than others. But they really want to paint something but lack of skill of painting. During this interview, leading me to the this approach , I want to make a mobile application that related to paint which allow them to express the feeling. 
 
 ## Stage 3
 
-During this stage, I am start to thinking about what kind of painting application are specificly made for these group of people.  Application such as Procreate is only playing the expressing role. The main stage at this stage become how to make something which is combined with 'painting' and 'interact with the world'. Speaking of the world, I mean the real world, so the VR technology just pops up into my head. How about make an application by using VR technology ?
+During this stage, I am start to thinking about what kind of painting application are specificly made for these group of people.  Application such as Procreate is only playing the expressing role. The main goal at this stage is to make something which is combined with 'painting' and 'interact with the world'. Speaking of the world, I mean the real world, so the VR technology just pops up into my head. How about make an application by using VR technology ?
 
 ## Stage 4
 
@@ -41,10 +41,18 @@ https://youtu.be/9DPuGFPEDyA
 ![image](https://user-images.githubusercontent.com/54293783/197086561-3fcd19b7-886d-4cf2-8519-d6fb9d766e49.png)
 <img src="images/cover.png" alt="Cover" width="50%"/>
 ## 2. AR software to help thoese with hearing loss
-
-![image](https://user-images.githubusercontent.com/54293783/197087038-9e191e6b-483c-4cbd-9cc2-b211e0884ac8.png)
-
 They are using computer vision and face recognition to located a person's face and to position the captions under the speak's chin. The text size and color change based on the speaker's tone and emphasis.
+![image](https://user-images.githubusercontent.com/54293783/197087038-9e191e6b-483c-4cbd-9cc2-b211e0884ac8.png)
+## 3. Apps for people who are having hearing loss / hearing impairment
+- Google Live Transcribe
+Google's Live Transcribe uses ASR technology to offer real-time transcription of speech into text.
+- AVA
+Lip reading can be harder in a group of people and this is one of main reasons AVA was created. If a person who is D/deaf who has hearing loss is with a group of friends, they can get thoese friends to connect to the app - then the person who has hearing loss will see live transcriptions of the group conversation. The speech is picked up using phone's microphone on screen the name of the person talking is displayed in front of what that person says.
+- TapSOS
+It offers a way for people who are D/deaf and those who have hearing loss to communicate with emergency services without needing to speak or listen. TapSOS is very visual and works by the user tapping the screen to select which options they need.
+
+
+
 
 
 #Prototype
