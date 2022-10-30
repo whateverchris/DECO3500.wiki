@@ -10,8 +10,25 @@ Once the targer user is confirmed and aims to a group of people who surrfering f
 
 There are my main foundings during the interview:
 
-Stage 1
+
 Most of people have their hearing aid on thei hear which causes some kind feeling of embarrassment. Since my initial goal is realted to accessibility ( from my understanding, the funcation of accessbility is to make a person to live like a normal person), I found there are a lot of exisiting physical devices or mobile application have already in the market to help these group of people to maintain their daily life (see Research Process). However, there is not specifc application to explore the inner world of these group of people. Some people told me that they usually talk to each other if it's in the same community. But it's only happend in the same community. There is no product to allow them to interact with the outside of world ,to express their feeling, to make some new friends.  So it's my approach  to give a solution for this issue.
+
+## Stage 2
+
+Based on that, I did second interview to find out which tool/platform they use frequently to interact with the world. 
+It turns out they normally use Weibo, Wechat to see the hot news around the world. But I don't find any tool/platform specificly focusing on hearing imparied people. Then, I conducted a poll that listing current popular way to express feeling  - writing a journal , painting , talk to close friends. It turns out they perfer to write a journal rather than others. But they really want to paint something but lack of skill of painting. During this interview, leading me to the this approach , I want to make a mobile application that related to paint which allow them to express the feeling. 
+
+## Stage 3
+
+During this stage, I am start to thinking about what kind of painting application are specificly made for these group of people.  Application such as Procreate is only playing the expressing role. The main stage at this stage become how to make something which is combined with 'painting' and 'interact with the world'. Speaking of the world, I mean the real world, so the VR technology just pops up into my head. How about make an application by using VR technology ?
+
+## Stage 4
+
+In this statge , I made some prototpes (you can check the video showcase ) to allow the users to paint on the application by using VR. The feedback is quite good. One of user told me that it gives him a motivation to go out since he wants to paint something  in order to match the scene of real world.  I also heard the suggestions that adding a feature (preset marks) to allow these group of people who can't draw quite well. They can use the preset marks to make quick painting.
+
+## Stage 5
+
+At this point, my thought is the interaction is build on the user and the application only which is mobile. The social concpet is not introduced to this application. How to link these people together on this application ? Thus, I have designed an Instagram like page to allow the user to create their own work page. Since it's a real world interaction by using VR, the application allows user the drop a location pin if he/she has made a design work on there. So other users are able to check the pin and make communication with each other.
 
 # Video Showcase
 
