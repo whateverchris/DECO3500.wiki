@@ -55,7 +55,7 @@ It offers a way for people who are D/deaf and those who have hearing loss to com
 
 
 
-#Prototype
+# Prototype
 
 Link
 https://www.figma.com/file/NhYQ6JmzgQDH9YhljvPPIR/DECO-3500-Seize-Sound?node-id=0%3A1
