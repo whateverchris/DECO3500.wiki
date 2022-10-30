@@ -5,7 +5,17 @@ This is a project for DECO 3500 - Social & Mobile Computing. It aims at allowing
 # Poster
 ![32e61a3f363887ec7c34d0e79a42ab6](https://user-images.githubusercontent.com/54293783/197082658-b76769aa-7083-4e60-8c80-b8dc3c189c1d.jpg)
 # Outline for design approaches
-Once the targer user is confirmed and aims to a group of people who surrfering from hearing imparied. My first step is to find related information such as quick statistics (see research section) on the internet to get the basic understanding of this group of people. And of course , 
+##Stage 1
+Once the targer user is confirmed and aims to a group of people who surrfering from hearing imparied. My first step is to find related information such as quick statistics (see research section) on the internet to get the basic understanding of this group of people. And of course , I have conducted three interview with hearing impairment people to find out if there is any design opportunities exsists.
+
+There are my main foundings during the interview:
+
+Stage 1
+Most of people have their hearing aid on thei hear which causes some kind feeling of embarrassment. Since my initial goal is realted to accessibility ( from my understanding, the funcation of accessbility is to make a person to live like a normal person), I found there are a lot of exisiting physical devices or mobile application have already in the market to help these group of people to maintain their daily life (see Research Process). However, there is not specifc application to explore the inner world of these group of people. Some people told me that they usually talk to each other if it's in the same community. But it's only happend in the same community. There is no product to allow them to interact with the outside of world ,to express their feeling, to make some new friends.  So it's my approach  to give a solution for this issue.
+
+# Video Showcase
+
+https://youtu.be/9DPuGFPEDyA
 
 # Research Process
 
@@ -21,6 +31,9 @@ They are using computer vision and face recognition to located a person's face a
 
 
 #Prototype
+
+Link
+https://www.figma.com/file/NhYQ6JmzgQDH9YhljvPPIR/DECO-3500-Seize-Sound?node-id=0%3A1
 
 All the high fidelity prototypes that showing downbelow are the final version of application based on user testing and evaluation (See user testing and evaluation section).
 
@@ -39,7 +52,7 @@ User is able to draw anything they want based the mood.
 
 Or they can use preset mark to do the work
 
-## P
+
 
 
 
